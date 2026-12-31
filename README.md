@@ -22,6 +22,18 @@ Preserve your valuable music data stored on vintage
 - Sector-by-sector verification after writing
 - Disk image creation for Gotek / FlashFloppy
 
+## Screenshots
+
+### Floppy Disk Backup
+
+![Floppy Disk Backup](https://q80-disk-studio.pages.dev/assets/floppy-en.webp)
+
+### Q-80 Image Builder
+
+![Q-80 Image Builder](https://q80-disk-studio.pages.dev/assets/builder-en.webp)
+
+[View all five functions on the official website](https://q80-disk-studio.pages.dev/#screenshots)
+
 ## Hardware Verification
 
 Development testing has been performed using:
